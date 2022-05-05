@@ -1,10 +1,10 @@
 # Territory Guidelines
-## Searching For New Phone Numbers
-How to search for new numbers to call in your territory
+## How manage and effectively use a territory in Alba
+How to use a territory in Alba. Including looking for your own numbers, how to call, when to write letters, what to record and how to keep Alba up-to-date.
 ### 1) Get new Territory
 Request a new territory from the territory servant. New territory will be sent to your email. Save the email in order to keep access to the territory.
 
-### 2) Search
+### 2) Searching for Numbers
 As of 2022 the entire territory has been updated with new contacts. So there is no need to look for new contacts, only to search for phone numbers for the existing contacts.
 
 A. Open your territory that has been emailed to you.
@@ -22,7 +22,7 @@ F. Repeat with all contacts in your territory.
 | What you find in the search tool | What you do with that information |
 --- | --- 
 | They have never lived at this address | Mark as not valid in Alba |
-| They live in another address| update address in Alba |
+| They live in another address| Update address in Alba |
 | They are living here, but have no listed phone numbers | Use this address for letter writing |
 | They live here and have phone numbers| Record numbers in your personal notes for future use |
 
@@ -34,7 +34,7 @@ If you can use an electronic spreadsheet, it will make recording information fas
 Now try calling all the numbers you have gathered.
 
 #### How to Call:
-A. Call the first number available
+
 | IF | THEN |
 --- | --- 
 | The number is NIS, English, or Bussiness  | Try the next number listed to the same person |
@@ -42,8 +42,30 @@ A. Call the first number available
 | The numbers were not at home -AND- you could not leave a message| Try once another day|
 | None of the numbers work listed for this person| Write a letter to the address|
 
+Make sure you keep good records for each number called. Mark the date and result for each in you own personal records.
 ### 5) Update territory in Alba
-### 6) Hand in territory
+Using your personal records update your territory in Alba.
 
+Find in Alba the matching name in your personal records
+
+For recording a phone call in the notes field record the date called, the phone number, and the result.
+For recording a letter leave a note saying you sent a letter with the date.
+
+#### Make sure you hit the green save button.
+
+On the right click the small gear then at home. 
+
+####place photo here
+
+This creates a green check to remind you that this person has been reached.
+
+Once every person has a green check by the name, the territory is done.
+
+### 6) Hand in territory
+You can hand in the territory yourself on the top right. Click the gear then, hand in territory.
+
+or
+
+Inform the territory servant and he will close it for you.
 
 
