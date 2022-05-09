@@ -1,5 +1,5 @@
 # Territory Guidelines
-## How manage and effectively use a territory in Alba
+## Phone Territory
 How to use a territory in Alba. Including looking for your own numbers, how to call, when to write letters, what to record and how to keep Alba up-to-date.
 ### 1) Get new Territory
 Request a new territory from the territory servant. New territory will be sent to your email. Save the email in order to keep access to the territory.
