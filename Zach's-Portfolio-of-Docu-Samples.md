@@ -31,9 +31,7 @@ Record all the numbers for all the contacts for your own personal reference. Lik
 
 If you can use an electronic spreadsheet, it will make recording information faster and easier. If you are more comfortable using pen and paper, that also works. However if you can learn how to use an election spreadsheet you will be able to work more efficiently. 
 ### 4) Try
-Now try calling all the numbers you have gathered.
-
-#### How to Call:
+Now try calling all the numbers you have gathered with help from the chart below.
 
 | IF | THEN |
 --- | --- 
