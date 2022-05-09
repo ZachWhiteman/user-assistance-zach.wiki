@@ -69,3 +69,27 @@ or
 Inform the territory servant and he will close it for you.
 
 
+## When a letter is returned
+
+### 1) Check for accuracy
+Make sure the address written on the envelop
+
+A. Sign into Alba
+
+B. Find the contact in Alba
+
+C. Make sure the address was written accurately.
+
+
+### 2) Verify residency
+Check that the contact you wrote to still lives at the address written to.
+
+A. Search for the current resident of that address in a search tool.
+
+B. If the current resident is not the same as the contact in Alba, mark the contact as moved.
+
+C. If the search tools says the contact still lives there move on to check 3. 
+
+### 3) Check Possibility
+
+### 4) Check Accuracy
