@@ -49,7 +49,7 @@ Find in Alba the matching name in your personal records
 For recording a phone call in the notes field record the date called, the phone number, and the result.
 For recording a letter leave a note saying you sent a letter with the date.
 
-****Make sure you hit the green save button.
+****Make sure you hit the green save button.****
 
 On the right click the small gear then at home. 
 
